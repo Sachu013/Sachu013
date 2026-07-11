@@ -71,6 +71,8 @@ A centralized college management platform that improves communication between st
 A web-based platform that allows citizens to submit, track, and manage public grievances efficiently. The system streamlines complaint registration, status tracking, and resolution while providing administrators with tools to monitor and address issues effectively.
 
 **Tech Stack:** Java, JSP, Servlets, MySQL, HTML, CSS, JavaScript
+
+
 ---
 
 
@@ -93,13 +95,6 @@ A web-based platform that allows citizens to submit, track, and manage public gr
 
 ---
 
-## 📈 GitHub Stats
-
-![Sachin's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Sachu013&show_icons=true&theme=github_dark)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Sachu013&layout=compact&theme=github_dark)
-
----
 
 ## 🤝 Connect With Me
 
